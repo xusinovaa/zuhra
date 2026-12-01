@@ -1,0 +1,270 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #ffe1f2, #e5d9ff, #d8f3ff);
+    color: #57345e;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: rgba(255,255,255,0.7);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    color: #e64b9a;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+nav a {
+    text-decoration: none;
+    color: #704078;
+    margin-left: 22px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ed4eaa;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 40px;
+}
+
+.hello {
+    color: #e34d9e;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #e344a0;
+}
+
+.hero h2 {
+    color: #9560c5;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    max-width: 520px;
+    line-height: 1.9;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: linear-gradient(45deg, #ed55a9, #9b65d6);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    box-shadow: 0 5px 20px #d58acb;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+}
+
+.hero-img {
+    position: relative;
+}
+
+.circle {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ffb8df, #c5a5ff);
+    display: grid;
+    place-items: center;
+    font-size: 110px;
+    box-shadow: 0 10px 40px #c18dc9;
+}
+
+.star, .heart {
+    position: absolute;
+    font-size: 40px;
+}
+
+.star {
+    top: 0;
+    right: -10px;
+}
+
+.heart {
+    bottom: 10px;
+    left: -25px;
+}
+
+section:not(.hero) {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #d8449c;
+    margin-bottom: 30px;
+}
+
+.about-card {
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px #d8b5e6;
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-card h3 {
+    color: #9861c4;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    line-height: 2;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,.85);
+    padding: 30px 18px;
+    border-radius: 25px;
+    box-shadow: 0 7px 20px #d9b5e7;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #fff0f8;
+}
+
+.card div {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #d94a9d;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.dreams {
+    background: linear-gradient(120deg, #f9bce0, #c8b5ff);
+    color: #633d78;
+}
+
+.dreams p {
+    line-height: 2;
+    max-width: 650px;
+    margin: auto;
+}
+
+.dreams h3 {
+    margin-top: 25px;
+    color: #a02f89;
+}
+
+.insta {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(45deg, #ff8a65, #e130a5, #833ab4);
+    font-weight: bold;
+    transition: .3s;
+}
+
+.insta:hover {
+    transform: scale(1.08);
+}
+
+footer {
+    background: #704078;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+@media (max-width: 850px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .circle {
+        width: 200px;
+        height: 200px;
+        font-size: 85px;
+    }
+}
